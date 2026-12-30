@@ -1,141 +1,141 @@
 {
-  "lastUpdated": "2026-12-29T04:11:25.315Z",
+  "lastUpdated": "2026-12-30T02:30:33.536Z",
   "rankings": {
     "1day": {
       "rising": [
         {
+          "sector": "AI・クラウド",
+          "change": 0
+        },
+        {
           "sector": "半導体",
-          "change": 0.8984797323145928
+          "change": 0
         },
         {
-          "sector": "エネルギー",
-          "change": 0.3950255737208943
-        },
-        {
-          "sector": "消費財・小売",
-          "change": 0.30354545646698067
-        },
-        {
-          "sector": "ヘルスケア・製薬",
-          "change": 0.12651974798194066
+          "sector": "EV・自動車",
+          "change": 0
         },
         {
           "sector": "金融",
-          "change": -0.29806833136636185
+          "change": 0
+        },
+        {
+          "sector": "ヘルスケア・製薬",
+          "change": 0
         }
       ],
       "falling": [
         {
-          "sector": "教育テクノロジー",
-          "change": -8.394002328065486
+          "sector": "AI・クラウド",
+          "change": 0
         },
         {
-          "sector": "量子コンピューティング",
-          "change": -4.291737436062262
-        },
-        {
-          "sector": "バイオテクノロジー",
-          "change": -2.288064810112316
+          "sector": "半導体",
+          "change": 0
         },
         {
           "sector": "EV・自動車",
-          "change": -1.798945232970657
+          "change": 0
         },
         {
-          "sector": "AI・クラウド",
-          "change": -0.6801540279507874
+          "sector": "金融",
+          "change": 0
+        },
+        {
+          "sector": "ヘルスケア・製薬",
+          "change": 0
         }
       ]
     },
     "1week": {
       "rising": [
         {
-          "sector": "航空宇宙・防衛",
-          "change": 3.7543312627648184
+          "sector": "AI・クラウド",
+          "change": 0
         },
         {
-          "sector": "鉱山・資源",
-          "change": 3.723175138460748
+          "sector": "半導体",
+          "change": 0
+        },
+        {
+          "sector": "EV・自動車",
+          "change": 0
+        },
+        {
+          "sector": "金融",
+          "change": 0
         },
         {
           "sector": "ヘルスケア・製薬",
-          "change": 2.694148581054247
-        },
-        {
-          "sector": "通信・メディア",
-          "change": 2.641132894554729
-        },
-        {
-          "sector": "消費財・小売",
-          "change": 2.5049069342562507
+          "change": 0
         }
       ],
       "falling": [
         {
-          "sector": "量子コンピューティング",
-          "change": -14.134584056791514
-        },
-        {
-          "sector": "バイオテクノロジー",
-          "change": -7.421239028973614
+          "sector": "AI・クラウド",
+          "change": 0
         },
         {
           "sector": "半導体",
-          "change": -3.256986551849168
-        },
-        {
-          "sector": "教育テクノロジー",
-          "change": -2.1736557819529487
+          "change": 0
         },
         {
           "sector": "EV・自動車",
-          "change": -1.3507218535495111
+          "change": 0
+        },
+        {
+          "sector": "金融",
+          "change": 0
+        },
+        {
+          "sector": "ヘルスケア・製薬",
+          "change": 0
         }
       ]
     },
     "1month": {
       "rising": [
         {
-          "sector": "量子コンピューティング",
-          "change": 19.796232182579363
+          "sector": "AI・クラウド",
+          "change": 0
         },
         {
           "sector": "半導体",
-          "change": 8.528076742227926
-        },
-        {
-          "sector": "AI・クラウド",
-          "change": 6.307369312195666
+          "change": 0
         },
         {
           "sector": "EV・自動車",
-          "change": 4.480374022671011
+          "change": 0
         },
         {
-          "sector": "航空宇宙・防衛",
-          "change": 2.5787652430599577
+          "sector": "金融",
+          "change": 0
+        },
+        {
+          "sector": "ヘルスケア・製薬",
+          "change": 0
         }
       ],
       "falling": [
         {
-          "sector": "バイオテクノロジー",
-          "change": -7.623228462045523
+          "sector": "AI・クラウド",
+          "change": 0
         },
         {
-          "sector": "暗号資産・ブロックチェーン",
-          "change": -3.9388646141159325
+          "sector": "半導体",
+          "change": 0
         },
         {
-          "sector": "ヘルスケア・製薬",
-          "change": -3.7786982879305033
-        },
-        {
-          "sector": "消費財・小売",
-          "change": -2.8602838756642197
+          "sector": "EV・自動車",
+          "change": 0
         },
         {
           "sector": "金融",
-          "change": -2.327784040780107
+          "change": 0
+        },
+        {
+          "sector": "ヘルスケア・製薬",
+          "change": 0
         }
       ]
     }
